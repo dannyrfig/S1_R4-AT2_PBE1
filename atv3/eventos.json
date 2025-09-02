@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nomeEvento": "Rock in Rio Lisboa",
+        "data": "2025-06-20"
+    },
+    {
+        "id": 2,
+        "nomeEvento": "Lollapalooza Brasil",
+        "data": "2025-03-28"
+    },
+    {
+        "id": 3,
+        "nomeEvento": "Comic Con Experience (CCXP)",
+        "data": "2025-12-04"
+    },
+    {
+        "id": 4,
+        "nomeEvento": "Web Summit Rio",
+        "data": "2025-05-05"
+    },
+    {
+        "id": 5,
+        "nomeEvento": "Bienal Internacional do Livro de São Paulo",
+        "data": "2025-07-05"
+    }
+]
